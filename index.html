@@ -1,0 +1,12 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Зажги огни города!</title><link rel="stylesheet" href="style.css"></head><body><main id="stage" aria-label="Зажги огни города!">
+<div id="scene" class="scene cover"></div><canvas id="shade" width="1600" height="900" hidden></canvas><canvas id="snow" width="1600" height="900" aria-hidden="true"></canvas>
+<div id="hero" hidden><canvas id="walker" width="316" height="400"></canvas><img id="pose" src="assets/stand.webp" alt="Фонарщик"></div>
+<div id="hud" hidden><div class="counter"><span class="tiny-lamp">✦</span> Огни города <b id="count">0 / 10</b><div id="dots"></div></div><div id="place"></div></div>
+<div id="controls"><button id="home" class="icon" title="На главную" aria-label="На главную" hidden><img src="assets/home.webp" alt=""></button><button id="sound" class="icon" title="Выключить звук" aria-label="Выключить звук"><img src="assets/sound.webp" alt=""></button></div>
+<div id="coverUI"><button id="play" class="image-btn"><img src="assets/play.webp" alt="Играть"></button></div>
+<div id="storyUI" hidden><div id="storyText" aria-live="polite"></div><button id="go" class="fancy">В путь!</button></div>
+<div id="mapUI" hidden><button id="startTask" class="fancy" hidden>К заданию</button><div id="mapMessage" aria-live="polite"></div></div>
+<div id="modal" hidden><section id="panel" role="dialog" aria-modal="true" aria-labelledby="taskTitle"><div class="panelhead"><span id="stepTag"></span><h1 id="taskTitle"></h1></div><div id="instruction"></div><div id="body"></div><div id="feedback" aria-live="polite"></div><div id="footer"><button id="skip" class="fancy">Пропустить задание</button><button id="backAnswer" class="fancy" hidden>Вернуться к решению</button><button id="check" class="fancy">Проверить</button></div><div id="reaction" hidden><img id="reactionImg" alt=""></div></section></div>
+<div id="finalUI" hidden><button id="again" class="image-btn"><img src="assets/again.webp" alt="Играть снова"></button></div>
+<div id="confirm" hidden><section><h2>Вернуться на главную?</h2><p>Все зажжённые огни и выполненные задания будут сброшены.</p><div><button class="fancy" id="yesHome">Да</button><button class="fancy" id="noHome">Нет</button></div></section></div>
+<audio id="music" src="assets/music.mp3" loop preload="auto"></audio></main><script src="game.js"></script></body></html>
